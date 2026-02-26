@@ -1,0 +1,84 @@
+Autonomous Hypothesis Testing Agent
+Run Timestamp : 2026-02-26_10-41-31
+Mode          : Fully Automatic
+======================================================================
+
+======================================================================
+       AUTONOMOUS HYPOTHESIS TESTING AGENT — FINAL REPORT
+======================================================================
+
+📊 EXECUTION SUMMARY
+   Total Hypotheses Tested  : 10
+   Significant Findings     : 10
+   Non-Significant Results  : 0
+   Bonferroni Threshold     : 0.00385
+
+🏆 TOP INSIGHTS — Ranked by Effect Size
+----------------------------------------------------------------------
+
+  #1  Variable  : 'relationship'
+        Insight   : [✅ SIGNIFICANT] 'relationship' and 'income': chi2=6233.8405, Cramér's V=0.4546 [Medium Effect]
+        p-value   : < 1e-300 (effectively zero)
+        Cramér's V  : 0.4546
+
+  #2  Variable  : 'marital_status'
+        Insight   : [✅ SIGNIFICANT] 'marital_status' and 'income': chi2=6061.748, Cramér's V=0.4483 [Medium Effect]
+        p-value   : < 1e-300 (effectively zero)
+        Cramér's V  : 0.4483
+
+  #3  Variable  : 'education'
+        Insight   : [✅ SIGNIFICANT] 'education' and 'income': chi2=4070.3816, Cramér's V=0.3674 [Medium Effect]
+        p-value   : < 1e-300 (effectively zero)
+        Cramér's V  : 0.3674
+
+  #4  Variable  : 'occupation'
+        Insight   : [✅ SIGNIFICANT] 'occupation' and 'income': chi2=3687.6207, Cramér's V=0.3497 [Medium Effect]
+        p-value   : < 1e-300 (effectively zero)
+        Cramér's V  : 0.3497
+
+  #5  Variable  : 'gender'
+        Insight   : [✅ SIGNIFICANT] 'gender' and 'income': chi2=1415.2864, Cramér's V=0.2166 [Small Effect]
+        p-value   : 1.00e-309
+        Cramér's V  : 0.2166
+
+  #6  Variable  : 'education_num'
+        Insight   : [✅ SIGNIFICANT] 'education_num' vs 'income': F=3819.9144, Eta Squared=0.1124 [Medium Effect]
+        p-value   : < 1e-300 (effectively zero)
+        Eta Squared : 0.1124
+
+  #7  Variable  : 'age'
+        Insight   : [✅ SIGNIFICANT] 'age' vs 'income': F=1876.1353, Eta Squared=0.0586 [Small Effect]
+        p-value   : < 1e-300 (effectively zero)
+        Eta Squared : 0.0586
+
+  #8  Variable  : 'hours_per_week'
+        Insight   : [✅ SIGNIFICANT] 'hours_per_week' vs 'income': F=1676.5486, Eta Squared=0.0527 [Small Effect]
+        p-value   : < 1e-300 (effectively zero)
+        Eta Squared : 0.0527
+
+  #9  Variable  : 'capital_gain'
+        Insight   : [✅ SIGNIFICANT] 'capital_gain' vs 'income': F=1551.5766, Eta Squared=0.0489 [Small Effect]
+        p-value   : < 1e-300 (effectively zero)
+        Eta Squared : 0.0489
+
+  #10  Variable  : 'capital_loss'
+        Insight   : [✅ SIGNIFICANT] 'capital_loss' vs 'income': F=694.7248, Eta Squared=0.0225 [Small Effect]
+        p-value   : 2.18e-151
+        Eta Squared : 0.0225
+
+📋 ALL TESTS RUN
+----------------------------------------------------------------------
+   1. [relationship vs income] → [✅ SIGNIFICANT] 'relationship' and 'income': chi2=6233.8405, Cramér's V=0.4546 [Medium Effect]
+   2. [marital_status vs income] → [✅ SIGNIFICANT] 'marital_status' and 'income': chi2=6061.748, Cramér's V=0.4483 [Medium Effect]
+   3. [capital_gain vs income] → [✅ SIGNIFICANT] 'capital_gain' vs 'income': F=1551.5766, Eta Squared=0.0489 [Small Effect]
+   4. [education_num vs income] → [✅ SIGNIFICANT] 'education_num' vs 'income': F=3819.9144, Eta Squared=0.1124 [Medium Effect]
+   5. [education vs income] → [✅ SIGNIFICANT] 'education' and 'income': chi2=4070.3816, Cramér's V=0.3674 [Medium Effect]
+   6. [occupation vs income] → [✅ SIGNIFICANT] 'occupation' and 'income': chi2=3687.6207, Cramér's V=0.3497 [Medium Effect]
+   7. [age vs income] → [✅ SIGNIFICANT] 'age' vs 'income': F=1876.1353, Eta Squared=0.0586 [Small Effect]
+   8. [hours_per_week vs income] → [✅ SIGNIFICANT] 'hours_per_week' vs 'income': F=1676.5486, Eta Squared=0.0527 [Small Effect]
+   9. [capital_loss vs income] → [✅ SIGNIFICANT] 'capital_loss' vs 'income': F=694.7248, Eta Squared=0.0225 [Small Effect]
+  10. [gender vs income] → [✅ SIGNIFICANT] 'gender' and 'income': chi2=1415.2864, Cramér's V=0.2166 [Small Effect]
+
+======================================================================
+  [AGENT] Autonomous analysis complete. Zero manual intervention.
+======================================================================
